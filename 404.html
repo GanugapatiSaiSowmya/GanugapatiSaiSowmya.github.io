@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Moved</title>
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>
+(function () {
+  var moves = [
+    [/^\/resume-roast\/(?:web\/)?(.*)$/i, "https://resumeroast.pages.dev/"],
+    [/^\/prooflens\/(?:web\/)?(.*)$/i, "https://proof-lens.pages.dev/"]
+  ];
+  for (var i = 0; i < moves.length; i++) {
+    var m = location.pathname.match(moves[i][0]);
+    if (m) { location.replace(moves[i][1] + m[1] + location.search + location.hash); return; }
+  }
+})();
+</script>
+</head>
+<body style="font-family:system-ui,sans-serif;max-width:560px;margin:15vh auto;padding:0 20px">
+<h1>Page not found</h1>
+<p>Looking for one of my projects?</p>
+<ul>
+<li><a href="https://resumeroast.pages.dev/">Resume Roast</a></li>
+<li><a href="https://proof-lens.pages.dev/">ProofLens</a></li>
+</ul>
+</body>
+</html>
